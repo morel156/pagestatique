@@ -57,7 +57,7 @@ justify-content:Center;
 les écrans n'ont pas la meme taille.
 
 
-13- un element inline est un element comme une ligne de phrase tandisqu'un element de type block est un paragraphe entier ...Exemple de code:
+13- un element inline est un element qui occupe la place nécessaire pour son affichage tandisqu'un element de type block est un élément qui occupe toute la place disponible  ...Exemple de code:
 inline: <p>pppppppppppppppppppppppppppppppppppppppppppp<p/>
 block:<p>pe,,einjngjbniugnjnkghkngi,nihnkihikkh
          jjgknjnjtkk,bkg,k,gk,nkg,kn,k,nk,bknkbnkk,k,hk,nkh
