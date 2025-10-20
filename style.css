@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+/* style pour le menu de navigation*/
+nav ul{
+    display: flex;
+    justify-content: end;
+    padding: 20px;
+}
+nav ul li{
+    list-style: none;
+    margin-left: 10px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+
+}
+nav ul li a:hover{
+    text-decoration:underline;
+    font-weight: bold;
+
+}
+/* style pour le titre principale*/
+h2{
+    position: absolute;
+    margin-top: -7px;
+    padding: 20px;
+}
+/* style pour l'image de l'entete*/
+img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+/* style pour les paragraphes de la page*/
+p{
+    text-align: justify;
+    padding: 10px;
+}
+/* style pour les titres des deux premières sections*/
+h1{
+    margin-left: 10px;
+}
+/* style pour le titre de la partie contacts*/
+h3{
+    text-align: center;
+}
+/* style pour le titre de la partie contacts*/
+.section2{
+   background-color: rgb(160, 166, 172);
+   border-radius: 5px;
+   margin: 10px;
+}
+/* style pour le titre de la partie contacts, formulaires*/
+form{
+    padding: 10px;
+    text-align: center;
+}
+/* style pour le pieds de page*/
+footer{
+    background-color: black;
+    color: white;
+    
+}
+h5{
+    text-align: center;
+    padding: 20px;
+}
